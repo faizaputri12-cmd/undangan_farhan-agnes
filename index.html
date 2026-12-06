@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Wedding</title>
+<meta property="og:title" content="Undangan Pernikahan"><meta property="og:description" content="Kami mengundang Anda di hari bahagia kami"><meta property="og:image" content="assets/img/couple.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌸</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Amiri&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="lock">
+<svg id="defs" width="0" height="0" style="position:absolute"></svg>
+<div class="bg"></div>
+<div id="decor"></div>
+
+<section id="cover">
+  <div class="gb"><div class="gl"></div><i class="lv l"></i><i class="lv r"></i><i class="fr"></i></div>
+  <div class="cv">
+    <p class="cap">The Wedding of</p>
+    <h1 class="script type"><span id="n1"></span> &amp; <span id="n2"></span></h1>
+    <p id="cdate"></p><p class="cap">Kepada Yth.</p><b id="guest"></b>
+    <button id="open" class="btn">Buka Undangan</button>
+  </div>
+</section>
+
+<div id="fabs"><button class="fab" id="theme" aria-label="Siang/Malam">🌙</button><button class="fab" id="music" aria-label="Musik">🎵</button></div>
+<nav><a href="#home">🏠</a><a href="#profil">💑</a><a href="#acara">📅</a><a href="#galeri">🖼️</a><a href="#gift">🎁</a><a href="#rsvp">✉️</a></nav>
+
+<main>
+<section id="home" class="pg"><div class="card arch" data-a="zoom">
+  <p class="ar">السلام عليكم ورحمة الله وبركاته</p><p class="cap">Sugeng Rawuh</p>
+  <p>Dengan memohon rahmat dan ridho Allah SWT, kami mengundang Bapak/Ibu/Saudara/i untuk hadir pada pernikahan kami.</p>
+  <div id="couple"></div>
+  <p class="cap">The Wedding of</p><h2 class="script big type" id="title"></h2><p id="dateTxt"></p>
+</div></section>
+
+<section class="pg"><div class="card" data-a="zoom"><p class="ar big" id="ar"></p><p id="arti"></p><b id="ref"></b></div></section>
+<section id="profil" class="pg"><h2 data-a="up">Bride &amp; Groom</h2><div id="prof"></div></section>
+
+<section id="acara" class="pg"><h2 data-a="up">Save The Date</h2><div id="cd" data-a="up"></div><div id="evt"></div>
+  <div class="card" data-a="up"><h3 class="st">Ingatkan Saya</h3><div id="rem"></div><p class="cap">Notifikasi browser hanya muncul saat halaman terbuka. Untuk pengingat pasti, simpan ke kalender.</p></div>
+</section>
+
+<section id="story" class="pg"><h2 data-a="up">Love Story</h2><div id="ls"></div></section>
+<section id="galeri" class="pg"><h2 data-a="up">Galeri Foto</h2><div id="gal"></div></section>
+
+<section id="gift" class="pg"><div class="card" data-a="up"><h3 class="st">Wedding Gift</h3>
+  <p>Bagi Bapak/Ibu/Saudara/i yang ingin mengirimkan hadiah pernikahan dapat melalui rekening di bawah ini:</p><button class="btn" id="gbtn">🎁 Klik Disini</button></div>
+  <div id="bank" hidden></div><p id="giftTxt"></p></section>
+
+<section id="rsvp" class="pg"><div class="card" data-a="up"><h3 class="st">Ucapan Sejahtera</h3>
+  <p>Berikan ucapan harapan dan doa kepada kedua mempelai.</p>
+  <div id="st"><div class="ok"><b id="nh">0</b>Hadir</div><div class="no"><b id="nt">0</b>Tidak Hadir</div></div>
+  <form id="f"><input name="nama" placeholder="Nama lengkap" required><textarea name="pesan" rows="3" placeholder="Ucapan dan doa" required></textarea>
+  <select name="hadir" required><option value="">Konfirmasi kehadiran</option><option>Hadir</option><option>Tidak Hadir</option></select>
+  <button class="btn">Kirim</button><button type="button" class="btn wa">WhatsApp</button></form>
+  <div id="wl"></div></div></section>
+
+<section class="pg"><div class="card arch" data-a="zoom"><div id="cl"></div>
+  <p>Merupakan kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+  <p class="cap">Matur nuwun &middot; Terima kasih</p><p>Wassalamu'alaikum Wr. Wb.</p>
+  <h2 class="script big" id="end"></h2><p id="fam"></p><button class="btn" id="share">Bagikan Undangan</button>
+</div></section>
+</main>
+<div id="lb"><img alt=""></div>
+<script src="config.js"></script><script src="main.js"></script>
+</body></html>

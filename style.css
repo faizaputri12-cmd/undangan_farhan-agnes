@@ -1,0 +1,100 @@
+:root{--gold:#c9a45c;--card:rgba(250,245,232,.94);--ink:#4a2c17;--acc:#b8893b;--petal:#fff;--glow:rgba(255,232,160,.7)}
+[data-theme=dark]{--card:rgba(52,32,20,.93);--ink:#ac9865;--acc:#f1d27c;--glow:rgba(255,200,110,.3)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}[hidden]{display:none!important}
+body{font:500 19px/1.55 'Cormorant Garamond',serif;color:var(--ink);background:#3a2310;text-align:center}
+body.lock{overflow:hidden}.lock nav,.lock #fabs{display:none}
+h2,h3,.btn,#cd div{font-family:Cinzel,serif}
+h2{color:#fff3c4;font-size:1.3rem;margin:10px 0 18px;padding:6px 22px;border:1px solid var(--gold);border-radius:30px;background:rgba(58,30,12,.65);text-shadow:0 2px 6px #000}
+[data-theme=dark] h2{background:rgba(28,15,8,.85)}
+h2.script,[data-theme=dark] h2.script{background:none;border:0;padding:0;margin:4px 0;text-shadow:none;color:var(--acc)}
+h3{font-size:1.05rem;margin:8px 0}
+.st{font:400 2.1rem/1.2 'Great Vibes',cursive;color:var(--acc);margin:4px 0 8px}
+.script{font-family:'Great Vibes',cursive;font-weight:400;font-size:2.5rem;color:var(--acc);line-height:1.2}
+.big{font-size:2.9rem}.cap{font-size:.9rem;opacity:.85;margin:6px 0}
+.ar{font:1.5rem/2.2 Amiri,serif;direction:rtl}
+/* latar gebyok: tetap, tidak ikut scroll */
+.bg{position:fixed;inset:0;z-index:-1;background:#d9c4a0;transition:background-color 1s}
+[data-theme=dark] .bg{background:#2a1a10}
+.bg::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,var(--glow),transparent 70%);opacity:0;transition:opacity 2s}
+body:not(.lock) .bg::after{opacity:1}
+.pg{min-height:100vh;padding:64px 42px 96px;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.card{width:100%;max-width:440px;margin:12px 0;padding:28px 22px;background:var(--card);border:1px solid var(--gold);border-radius:16px;box-shadow:inset 0 0 0 5px var(--card),inset 0 0 0 6px var(--gold),0 12px 40px rgba(0,0,0,.45);backdrop-filter:blur(3px)}
+.arch{border-radius:200px 200px 16px 16px;padding-top:56px}
+.btn{background:linear-gradient(#e6c981,#b8923b);color:#3a2310;border:0;padding:11px 24px;margin:8px 4px 0;border-radius:30px;font-weight:700;font-size:.85rem;cursor:pointer;text-decoration:none;display:inline-block;transition:transform .2s}
+.btn:hover{transform:scale(1.06)}
+a,button,input,select,textarea{outline-offset:3px}
+input,select,textarea{width:100%;padding:11px;margin:6px 0;border:1px solid var(--gold);border-radius:10px;background:rgba(255,255,255,.35);color:inherit;font:inherit}
+option{color:#222}
+.ph{aspect-ratio:3/4;background:linear-gradient(135deg,#ecd9ae,#b8893b);border:2px solid var(--gold);border-radius:12px;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.ph.box{width:110px;aspect-ratio:3/4;margin:0 auto 12px;border-radius:24px}
+#couple .ph{width:150px;margin:12px auto;border-radius:18px}
+#cl .ph{width:170px;margin:0 auto 14px;border-radius:18px}
+#gal{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:440px;width:100%}#gal .ph{cursor:zoom-in}
+#cd{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
+#cd div{min-width:62px;padding:8px 4px;background:#fff;border:1px solid var(--gold);border-radius:10px;font-size:1.4rem;color:#4a2c17}
+#cd small{display:block;font-size:.65rem}
+#st{display:flex;gap:10px;margin:10px 0}#st div{flex:1;border-radius:12px;padding:6px;color:#fff;font-size:.9rem}#st b{display:block;font-size:1.5rem}
+.ok{background:#2e9e6a}.no{background:#d0525e}
+#wl{max-height:240px;overflow:auto;text-align:left;margin-top:14px}
+.w{border-bottom:1px dashed var(--gold);padding:8px 0}.w small{opacity:.7}
+#bank{width:100%;display:flex;flex-direction:column;align-items:center}
+#giftTxt{color:#fff3c4;max-width:420px;background:rgba(58,30,12,.65);padding:8px 16px;border-radius:14px;margin-top:6px}
+/* cover: pintu gebyok yang membuka */
+#cover{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#cover::before{content:'';position:absolute;inset:0;background:#d9c4a0;transition:opacity 1.4s 2s}
+[data-theme=dark] #cover::before{background:#2a1a10}
+.gb{position:relative;aspect-ratio:1130/2000;width:min(96vw,calc(92vh*.565));perspective:1500px;transition:transform 1.6s 1.7s ease-in,opacity 1.2s 2s}
+.gb i{position:absolute;background-size:100% 100%}
+.gl{position:absolute;inset:20% 10% 3%;background:radial-gradient(ellipse,#fff3b0,#e8b84a 60%,#8a5a1a);z-index:1}
+.fr{inset:0;background-image:url(assets/img/files/frame.webp);z-index:3}
+.lv{top:25.5%;width:38.94%;height:72.4%;z-index:2;backface-visibility:hidden;transition:transform 2.4s cubic-bezier(.65,0,.25,1)}
+.lv.l{left:10.88%;background-image:url(assets/img/files/daun-kiri.webp);transform-origin:0 50%}
+.lv.r{left:49.82%;background-image:url(assets/img/files/daun-kanan.webp);transform-origin:100% 50%}
+/* kartu cover berbentuk gunungan */
+.cv{--w:min(70vw,320px);--g:polygon(50% 0,56% 8%,64% 20%,74% 36%,84% 54%,92% 72%,96% 86%,90% 96%,74% 100%,26% 100%,10% 96%,4% 86%,8% 72%,16% 54%,26% 36%,36% 20%,44% 8%);position:absolute;z-index:4;width:var(--w);aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(var(--w)*.24) calc(var(--w)*.14) calc(var(--w)*.06);background:var(--gold);clip-path:var(--g);transition:opacity 1s,transform 1s}
+.cv::before{content:'';position:absolute;inset:4px;background:var(--card);clip-path:var(--g)}
+.cv>*{position:relative}.cv .script{font-size:1.75rem}.cv .btn{margin-top:10px}
+#cover.open .lv.l{transform:rotateY(100deg)}#cover.open .lv.r{transform:rotateY(-100deg)}
+#cover.open .gb{transform:scale(2.4);opacity:0}#cover.open::before{opacity:0}
+#cover.open .cv{opacity:0;transform:scale(.85)}#cover.open{pointer-events:none}
+#cover .type{animation:rv 2.6s .5s forwards}
+/* dekor bunga: tetap di layar, bergoyang */
+#decor{position:fixed;inset:0;z-index:55;pointer-events:none}body.done #decor{z-index:1}
+.cn{position:absolute;width:min(58vw,300px)}
+.cn svg{width:100%;display:block;transform-origin:0 0;animation:sway 6s ease-in-out infinite alternate}
+.tl{top:0;left:0}.tr{top:0;right:0;transform:scaleX(-1)}.bl{bottom:0;left:0;transform:scaleY(-1)}.br{bottom:0;right:0;transform:scale(-1)}
+.tc{top:0;left:50%}.bc{bottom:0;left:50%;transform:scaleY(-1)}.tc.c2{transform-origin:0 0;transform:scaleX(-1)}.bc.c2{transform-origin:0 50%;transform:scale(-1,-1)}
+.vn{position:absolute;top:0;bottom:0;width:70px;overflow:hidden}.vl{left:0}.vr{right:0;transform:scaleX(-1)}
+.vn div{margin-bottom:-20px;transform-origin:50% 0;animation:sway2 4s ease-in-out infinite alternate}.vn svg,.hn svg{display:block;width:100%}
+.hn{position:absolute;left:0;right:0;height:66px;display:flex;overflow:hidden}.ht{top:0}.hb{bottom:0;transform:scaleY(-1)}
+.hn div{flex:none;width:196px;margin-right:-20px;transform-origin:0 50%;animation:sway2 4s ease-in-out infinite alternate}
+.bob{transform-box:fill-box;transform-origin:center;animation:bob 4s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-4deg)}to{transform:rotate(5deg)}}
+@keyframes sway2{from{transform:rotate(-3deg)}to{transform:rotate(3deg)}}
+@keyframes bob{from{transform:rotate(-10deg)}to{transform:rotate(10deg)}}
+.fp{position:fixed;top:-20px;z-index:4;pointer-events:none;animation:fall linear infinite;background:var(--petal);border-radius:0 100% 0 100%;opacity:.85}
+.fp.g{background:var(--gold);border-radius:50%;box-shadow:0 0 8px var(--gold)}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(720deg)}}
+/* kontrol */
+#fabs{position:fixed;right:10px;bottom:76px;display:flex;flex-direction:column;gap:10px;z-index:20}
+.fab{width:44px;height:44px;border-radius:50%;border:2px solid var(--gold);background:var(--card);font-size:1.2rem;cursor:pointer}
+.spin{animation:spin 4s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:center;gap:2px;padding:6px;background:var(--card);border-top:2px solid var(--gold);z-index:20}
+nav a{text-decoration:none;font-size:1.4rem;padding:2px 11px}
+#lb{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,.92);z-index:99}
+#lb.on{display:flex}#lb img{max-width:92%;max-height:88%}
+#toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--gold);color:#2e1809;padding:10px 18px;border-radius:20px;z-index:99;animation:fade 3s forwards}
+@keyframes fade{80%{opacity:1}to{opacity:0}}
+/* animasi masuk */
+[data-a]{opacity:0;transition:opacity 1s,transform 1s}
+[data-a=up]{transform:translateY(50px)}[data-a=left]{transform:translateX(-70px)}[data-a=right]{transform:translateX(70px)}[data-a=zoom]{transform:scale(.8)}
+[data-a].in{opacity:1;transform:none}
+.type{clip-path:inset(0 100% 0 0)}.type.in,.in .type{animation:rv 2.2s .3s forwards}
+@keyframes rv{to{clip-path:inset(0)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}[data-a]{opacity:1;transform:none}.type{clip-path:none}}
+@media(min-aspect-ratio:1/1){#gal{max-width:720px!important;grid-template-columns:repeat(3,1fr)!important}}
+body.lock .tc,body.lock .bc{display:none}
+html[data-theme=dark] #rsvp input,html[data-theme=dark] #rsvp textarea,html[data-theme=dark] #rsvp select{background:rgba(0,0,0,.45)!important;color:#f4ead0!important}
+html[data-theme=dark] #rsvp ::placeholder{color:#f4ead0!important;opacity:.65!important}
