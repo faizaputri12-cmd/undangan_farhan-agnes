@@ -40,9 +40,9 @@ ping();
 /* ---- daftar hadir + ucapan (satu form, Google Apps Script) ---- */
 let nh = 0, nt = 0;
 const post = d => C.api ? fetch(C.api, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' }, body: JSON.stringify(d) }) : Promise.resolve();
-const add = (w, top) => { const d = document.createElement('div'); d.className = 'w'; d.innerHTML = '<b></b> <small></small><p></p>'; const [a, b, c] = d.children;
+const add = (w, top) => { if (!w.nama) return; const d = document.createElement('div'); d.className = 'w'; d.innerHTML = '<b></b> <small></small><p></p>'; const [a, b, c] = d.children;
   a.textContent = w.nama; b.textContent = w.hadir == 'Hadir' ? '✔ Hadir' : '✖ Tidak hadir'; c.textContent = w.pesan || '';
-  w.hadir == 'Hadir' ? nh++ : nt++; $('#nh').textContent = nh; $('#nt').textContent = nt; $('#wl')[top ? 'prepend' : 'append'](d) };
+  if (w.hadir == 'Hadir') nh++; else if (w.hadir == 'Tidak Hadir') nt++; $('#nh').textContent = nh; $('#nt').textContent = nt; $('#wl')[top ? 'prepend' : 'append'](d) };
 if (C.api) fetch(C.api).then(r => r.json()).then(a => a.reverse().forEach(w => add(w))).catch(() => {});
 $('#f').onsubmit = e => { e.preventDefault(); const f = new FormData(e.target), d = { type: 'rsvp', nama: f.get('nama').trim(), hadir: f.get('hadir'), pesan: f.get('pesan').trim() };
   post(d).then(() => { add(d, true); e.target.reset(); toast('Terima kasih, ucapan & konfirmasi terkirim 💌') }).catch(() => toast('Gagal mengirim, coba lagi')) };
