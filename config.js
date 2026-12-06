@@ -24,5 +24,5 @@ const CONFIG = {
   bank: [ { bank: "BCA", no: "7315273684", name: "Agnes Anatasya Kumala Dewi" }, { bank: "MANDIRI", no: "1380029908766", name: "Agnes Anatasya Kumala Dewi" } ],
   gift: "Kirim hadiah ke: Tegal ngasem, Nangsri, Manisrenggo, Klaten",
   api: "https://script.google.com/macros/s/AKfycbwAmEBeLhwCR9lFZLROcFXjhdWAYCvsvqV5Js41l2d9-HtcIzJj2BPjxcp-Be5vRLXamA/exec",            // isi URL Google Apps Script (lihat backend/apps-script.gs)
-  wa: "6287708970773" // nomor WhatsApp cadangan, format 62...
+  wa: "6287708970773" // nomor WhatsApp cadangan, format 62..
 };
